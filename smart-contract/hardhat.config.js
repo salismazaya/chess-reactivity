@@ -18,7 +18,7 @@ module.exports = {
       url: "https://0xrpc.io/hoodi",
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
     },
-    shanoon: {
+    shannon: {
       url: "https://dream-rpc.somnia.network",
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
     },
