@@ -7,7 +7,7 @@ declare global {
 
 import { useState, useCallback, useEffect } from 'react';
 import { ethers } from 'ethers';
-import { GameSDK, ChessSDK } from '@chess-reactivity/sdk';
+import { GameSDK, ChessSDK } from '../sdk';
 import {
     createSomniaPublicClient,
     createSomniaWalletClient,

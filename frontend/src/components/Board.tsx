@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Chessboard } from 'react-chessboard';
 import { Chess, type Square } from 'chess.js';
-import { squareToIndex } from '@chess-reactivity/sdk';
+import { squareToIndex } from '../sdk';
 import { stateToFen } from '../lib/chessUtils';
 
 interface BoardProps {

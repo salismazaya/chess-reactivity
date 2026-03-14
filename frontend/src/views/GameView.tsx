@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { ethers } from 'ethers';
-import { encodeMove } from '@chess-reactivity/sdk';
+import { encodeMove } from '../sdk';
 import { Board } from '../components/Board';
 import type { GameContext } from './LobbyView';
 import type { SubscriptionCallback } from '@somnia-chain/reactivity';
